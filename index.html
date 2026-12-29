@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dist.css">
+    <script src="index.js" defer></script>
+    <title>Vault Door</title>
+</head>
+
+<body class="min-h-screen bg-slate-950 text-slate-100 flex items-center justify-center p-6 font-mono">
+  <main class="w-full max-w-md rounded-2xl border border-cyan-500/30 bg-slate-900 p-6 shadow-2xl shadow-cyan-500/10">
+    <h1 class="text-2xl font-bold tracking-widest text-cyan-400 text-center">VAULT DOOR</h1>
+    <p id="status" class="mt-4 rounded-lg border border-slate-700 py-3 text-center font-bold text-slate-300">LOCKED</p>
+
+    <input id="codeInput" type="password" maxlength="4" placeholder="••••" onkeyup="handleTyping()"
+      class="mt-4 w-full rounded-lg border border-slate-700 bg-slate-950 p-3 text-center text-3xl tracking-[0.5em] outline-none focus:border-cyan-400">
+
+    <div class="mt-2 flex justify-between text-sm text-slate-400">
+      <span id="charCount">0 / 4</span>
+      <span>Attempts left: <span id="attempts">3</span></span>
+    </div>
+    <p id="message" class="mt-2 h-6 text-center text-sm text-amber-400"></p>
+
+    <div class="mt-2 grid grid-cols-3 gap-2">
+      <button id="unlockBtn" onclick="handleUnlock()" class="rounded-lg bg-cyan-500 py-2 font-bold text-slate-950 hover:bg-cyan-400 disabled:opacity-40">Unlock</button>
+      <button id="toggleBtn" onclick="toggleCode()" class="rounded-lg border border-slate-600 py-2 hover:bg-slate-800">Show</button>
+      <button onclick="handleReset()" class="rounded-lg border border-rose-500/50 py-2 text-rose-400 hover:bg-rose-500/10">Reset</button>
+    </div>
+
+    <h2 class="mt-6 text-xs tracking-widest text-slate-500">ACCESS LOG</h2>
+    <ul id="log" class="mt-2 space-y-2"></ul>
+  </main>
+</body>
+
+</html>
+
+
