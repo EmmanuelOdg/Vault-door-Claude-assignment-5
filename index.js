@@ -36,7 +36,7 @@ function createVault(secretCode, maxAttempts) {
 
             if (unlocked) {
                 throw new VaultError(
-                    'Vault is already unlocked',
+                    'Vault is already unlocked, kindly reset',
                 );
             }
 
@@ -136,12 +136,14 @@ function handleUnlock() {
         }
         count = count + 1;
         attempts.textContent = Vault.getAttemptsLeft();
+        message.textContent = '';
 
         if (Vault.isLocked()) {
             unlockBtn.setAttribute('disabled', '');
             statusText.textContent = 'JAMMED';
+            message.textContent =
+                'No attempts left. Click Reset.';
         }
-        message.textContent = '';
 
         span1.textContent = `Attempt ${count} `;
 
