@@ -2,11 +2,11 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="dist.css">
-    <script src="index.js" defer></script>
-    <title>Vault Door</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="dist.css">
+  <script src="index.js" defer></script>
+  <title>Vault Door</title>
 </head>
 
 <body class="min-h-screen bg-slate-950 text-slate-100 flex items-center justify-center p-6 font-mono">
@@ -24,9 +24,12 @@
     <p id="message" class="mt-2 h-6 text-center text-sm text-amber-400"></p>
 
     <div class="mt-2 grid grid-cols-3 gap-2">
-      <button id="unlockBtn" onclick="handleUnlock()" class="rounded-lg bg-cyan-500 py-2 font-bold text-slate-950 hover:bg-cyan-400 disabled:opacity-40">Unlock</button>
-      <button id="toggleBtn" onclick="toggleCode()" class="rounded-lg border border-slate-600 py-2 hover:bg-slate-800">Show</button>
-      <button onclick="handleReset()" class="rounded-lg border border-rose-500/50 py-2 text-rose-400 hover:bg-rose-500/10">Reset</button>
+      <button id="unlockBtn" onclick="handleUnlock()"
+        class="rounded-lg bg-cyan-500 py-2 font-bold text-slate-950 hover:bg-cyan-400 disabled:opacity-40">Unlock</button>
+      <button id="toggleBtn" onclick="toggleCode()"
+        class="rounded-lg border border-slate-600 py-2 hover:bg-slate-800">Show</button>
+      <button onclick="handleReset()"
+        class="rounded-lg border border-rose-500/50 py-2 text-rose-400 hover:bg-rose-500/10">Reset</button>
     </div>
 
     <h2 class="mt-6 text-xs tracking-widest text-slate-500">ACCESS LOG</h2>
@@ -35,5 +38,3 @@
 </body>
 
 </html>
-
-

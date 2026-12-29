@@ -81,6 +81,26 @@ function handleUnlock() {
         const list = document.createElement('li');
         const span1 = document.createElement('span');
         const span2 = document.createElement('span');
+        list.classList.add(
+            'flex',
+            'justify-between',
+            'items-center',
+            'rounded-lg',
+            'border',
+            'border-slate-700',
+            'bg-slate-950',
+            'px-4',
+            'py-2',
+            'text-sm',
+        );
+        span1.classList.add('text-slate-400');
+        span2.classList.add(
+            'rounded-full',
+            'px-3',
+            'py-1',
+            'text-xs',
+            'font-bold',
+        );
         if (Vault.tryCode(codeInput.value)) {
             statusText.textContent = 'ACCESS GRANTED';
             statusText.classList.remove(
@@ -94,6 +114,10 @@ function handleUnlock() {
                 'border-emerald-400',
             );
             span2.textContent = 'GRANTED';
+            span2.classList.add(
+                'bg-emerald-500/10',
+                'text-emerald-400',
+            );
         } else {
             statusText.textContent = 'ACCESS DENIED';
             statusText.classList.remove(
@@ -105,6 +129,10 @@ function handleUnlock() {
                 'border-red-400',
             );
             span2.textContent = 'DENIED';
+            span2.classList.add(
+                'bg-red-500/10',
+                'text-red-400',
+            );
         }
         count = count + 1;
         attempts.textContent = Vault.getAttemptsLeft();
